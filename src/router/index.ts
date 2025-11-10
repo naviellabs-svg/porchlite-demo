@@ -4,6 +4,7 @@ import MemoryCareHome from '@/pages/MemoryCareHome.vue'
 import SkilledNursingHome from '@/pages/SkilledNursingHome.vue'
 import Services from '@/pages/ServicesPage.vue'
 import Contact from '@/pages/ContactPage.vue'
+import BlogPage from '@/pages/BlogPage.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -23,6 +24,7 @@ const router = createRouter({
     },
     { path: '/services', name: 'services', component: Services, meta: { title: 'Services' } },
     { path: '/contact', name: 'contact', component: Contact, meta: { title: 'Contact' } },
+    { path: '/blog', name: 'blog', component: BlogPage, meta: { title: 'Blog' } }
   ],
   scrollBehavior: () => ({ top: 0 }),
 })
